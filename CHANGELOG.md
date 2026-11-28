@@ -2,6 +2,28 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-11-29
+
+**매일 재확인 — Firecrawl · Obsidian**
+
+**Firecrawl**
+
+① **MCP 서버 v3.42.0** — npm `firecrawl-mcp` v3.41.0(11-19) → v3.42.0(2026-11-27)
+
+② **Alexandria 도구가 library 둘로** — 전체 도구 묶음의 `firecrawl_find_tools` → `alexandria_library_search`·`alexandria_library_read`(옛 호출에는 답함, 커넥터 고정 목록은 그대로). 11-10·11-16 에 바뀌었는데 지난 확인에서 빠졌음 (MCP 서버 README)
+
+③ **채용·항공편·할인 데이터** — changelog 에 2026-11-23 ChatGPT·Claude 용 채용 도구, 11-24 실시간 항공편 추적, 11-25 블랙 프라이데이 쿠폰 검색이 생김. 규모 수치는 자사 표기
+
+④ **단백질 조회 무료** — 적혀 있지 않음 → Research 문서에 `/search/research/proteins`(UniProtKB/Swiss-Prot 기록, 무료). 언제 생겼는지는 모름
+
+**Obsidian**
+
+① **Claude 디렉터리에 올라감** — claude.ai 에 스킬마다 ZIP 을 손으로 올리던 것 → 2026-11-25 부터 공식 Obsidian Skills 를 Claude 공식 플러그인 디렉터리에서 더함 (공식 도움말)
+
+② **도움말 Skills → Connectors** — 스킬 묶음 도움말 이름이 `Skills` → `Connectors`(2026-11-25). MCP 커넥터가 아니라 같은 Agent Skills 묶음임
+
+③ **REST API 플러그인 5.6.0** — 커뮤니티 플러그인 Local REST API with MCP v5.5.2 → v5.6.0(2026-11-26), 요구 앱 1.13.1 → 1.15.1, `..` 경로 거부 보안 수정
+
 ## 2026-11-28
 
 **매일 재확인 — Claude · Notion**

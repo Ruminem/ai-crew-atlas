@@ -2,6 +2,24 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-01
+
+**매일 재확인 — Perplexity · Jev**
+
+**Perplexity**
+
+① **MCP 서버 v1.5.0** — npm `@perplexity-ai/mcp-server` v1.3.0 → v1.5.0(2026-11-25, 1.4.0 은 npm 에 안 올라옴)
+
+② **MCP 도구가 다섯으로** — 네 도구 → `perplexity_context` 가 더해짐. Context API(`POST /v1/context`)로 아는 URL 의 본문을 가져오고 원격 서버에도 있음
+
+③ **Time Machine 생김** — Search API·Context API 에 `snapshot_as_of` 를 주면 최대 365일 전 저장본으로 답함. usage tier 0–5 는 API 마다 모두 50회까지(API changelog 2026-11)
+
+④ **가입 크레딧으로는 일부 API 안 열림** — 1회 가입 크레딧만으로는 Agent API·Orchestrator API·batch 생성을 못 쓰고 크레딧을 사 넣어야 함(API changelog 2026-11). 지난 확인에서 빠졌던 공식 사실임
+
+⑤ **Portable Computer 로컬 모델 밝혀짐** — PPLX 27B·Qwen 27B 중 하나를 돌림(Nemotron 은 곧). Enterprise 는 조직 관리자가 로컬 추론을 켜야 쓰고 기본은 꺼짐(도움말). 지난 확인에서 빠졌던 공식 사실임
+
+⑥ **Computer MCP 에 usage_get·incognito** — 남은 Computer 사용량을 크레딧 없이 읽는 `usage_get` 도구와, 기록·메모리에 안 남고 24시간 뒤 사라지는 incognito 대화가 생김(API changelog 2026-11)
+
 ## 2026-11-30
 
 **매일 재확인 — ChatGPT · Grok**

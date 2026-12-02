@@ -2,6 +2,22 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-03
+
+**매일 재확인 — NotebookLM · Blotato**
+
+**NotebookLM**
+
+① **기업판 이름 공식 변경** — 문서마다 이름이 갈림 → Google Cloud 문서(라이선스·API, 2026-12-01 갱신)가 "Gemini Notebook Enterprise is renamed to Gemini Notebook for business" 라고 밝힘. 제품 페이지·요금제 도움말은 아직 "for enterprise"
+
+**Blotato**
+
+① **3BOOKS 행사 끝남** — 첫 달 50% 할인 + 크레딧 5,000(11-30 까지) → 지금 걸린 행사 없음(Current Promo 도움말)
+
+② **비영리 요금 생김** — 학생·비영리 할인 없음 → 등록된 비영리·자선 단체는 Solo 에 비영리 요금(단체 도메인 메일로 지원 채팅에 청하면 코드를 받음, 할인 폭은 안 적음). 학생·교육 할인은 여전히 없음
+
+③ **AI Info 도 12곳** — 지원 플랫폼 11곳 → 12곳(Google Business Profile 포함). 사이트 꼬리말만 아직 11곳
+
 ## 2026-12-02
 
 **매일 재확인 — Gemini · Higgsfield**

@@ -2,6 +2,34 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-04
+
+**매일 재확인 — Claude · Notion**
+
+**Claude**
+
+① **Claude Design 이 앱 안으로** — 따로 있던 claude.ai/design → 2026-12-01 부터 모든 등급의 아티팩트 종류, 옛 주소는 2026-12-14 에 닫힘
+
+② **Claude Science 플러그인으로** — 따로 있던 앱 → 2026-12-02 부터 Claude 안의 플러그인으로 옮기는 중(Pro·Max·Ultra 먼저), 옛 앱은 2026-12-16 까지
+
+③ **Apple Watch 앱** — 없음 → 2026-12-01 모든 등급(Enterprise 는 owner 가 켬, HIPAA 조직은 안 됨)
+
+④ **Team·Enterprise 새 Projects** — 없음 → 2026-11-30 베타, 관련 일을 스레드로 나눠 동시에 돌림
+
+⑤ **모바일 접근 제어** — 없음 → 2026-12-02 Team·Enterprise Owner 가 관리 안 되는 앱이나 모바일 전부를 막을 수 있음
+
+⑥ **Sonnet 4.6 선택기에서 빠짐** — 2026-12-08 부터 Free·Pro·Max·Ultra 의 모델 선택기에서 빠짐
+
+⑦ **Google Workspace 안의 Claude** — 항목에 없음 → Claude for Google Workspace(베타, 2026-10-06, Docs·Sheets·Slides 곁 창, 유료 등급만)와 Google Docs·Sheets·Slides 커넥터(베타). 지난 확인들에서 빠졌던 사실
+
+⑧ **Enterprise 가격에 세금 표기** — "US$20/seat/month, billed annually" → "US$20/seat/month + tax, billed annually", 금액·조건은 그대로
+
+**Notion**
+
+① **회의록이 Notetaker 로** — AI Meeting Notes → 2026-12-01 Notion Notetaker(어느 화상회의 도구든 받아 적음, 캘린더로 자동 시작, Zoom·Google Meet 화자 구분), 등급·가격은 그대로이고 크레딧도 아직 안 깎음
+
+② **Autofill 도 크레딧 안 깎음** — 도움말이 "Database Autofill and Notion Notetaker do not currently reduce credit balance" 로 적음. 지난 확인에서 빠졌던 사실
+
 ## 2026-12-03
 
 **매일 재확인 — NotebookLM · Blotato**

@@ -2,6 +2,24 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-05
+
+**매일 재확인 — Firecrawl · Obsidian**
+
+**Firecrawl**
+
+① **스타트업 크레딧 2배** — 2026-11-30 Firecrawl for Startups 신설. 연 결제 등급 월 크레딧 2배를 1년, 더 받는 몫은 월 $2.5k · 연 $30k 어치까지. 투자 $10M 미만 · 50명 미만 · 설립 5년 미만
+
+② **파일 파싱 단가 갈림** — 2026-12-03 changelog 는 MCP 파일 모드가 파일 통째로 1 크레딧이라 하고, parse 문서는 PDF 페이지당 1 그대로
+
+③ **Local 에 crawl·파서** — 2026-12-02 Firecrawl Local 에 Rust 로 다시 짠 crawl, 2026-12-03 Rust 파일 파서 공개(속도 배수는 자사 수치)
+
+④ **550+ 제공자 문구 빠짐** — 본체 README·가격표에서 "550+ data providers" 가 사라짐
+
+**Obsidian**
+
+① **Skills 설치처 더 있음** — 공식 도움말 Connectors 에 Kiro(`kiro-cli powers install obsidian`)·Antigravity·Muse·GitHub Copilot·OpenCode 설치법과 ChatGPT 플러그인의 Dots 지원이 실려 있음. Muse 에서는 obsidian-cli 스킬이 안 됨. 지난 확인에서 빠졌던 사실
+
 ## 2026-12-04
 
 **매일 재확인 — Claude · Notion**

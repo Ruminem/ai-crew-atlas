@@ -2,6 +2,38 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-06
+
+**매일 재확인 — ChatGPT · Grok**
+
+**ChatGPT**
+
+① **Dot 이 Plus 로** — 2026-12-02 부터 지원 지역 18세 이상 Plus 에 순차 배포, 같은 날 EEA·영국·스위스 Pro 에도 열림. Dot 이 있는 미국 Plus 는 ChatGPT Wallet 도 씀
+
+② **Codex 에서 GPT-5.6 은퇴** — 2026-12-02 GPT-5.6 Sol·Terra 가 대부분 사용자의 모델 선택에서 빠짐, 2026-12-23 부터 기존 스레드는 GPT-6.2 Sol·GPT-6.1 Terra 로 자동 전환. 도움말 표·가격표는 아직 Free·Go 의 GPT-5.6 Terra 를 적음
+
+③ **Business 2배 판촉 연장** — 대상 워크스페이스 생성 기간 11-23–11-30 → 11-23–12-07, 혜택은 12-31 까지 그대로
+
+④ **Business fast mode 요율** — 2026-12-31 까지 Work·Codex fast mode 가 Standard 속도와 같은 요율로 포함 사용량·크레딧을 씀(Standard·Premium 좌석). 11-30 에는 도움말에 없던 문장
+
+⑤ **Business 1좌석부터** — 개요 도움말·가격표 FAQ 는 1좌석(1–200)부터라 하고 learn 가격 페이지 각주는 아직 2+ 라 공식끼리 갈림
+
+⑥ **앱 크레딧 묶음 바뀜** — App Store 목록에 125 Credits $5.00 · 2500 Credits $90.00 이 보이고 1000 Credits $40.00 은 안 보임(상위 10개만 보이는 목록)
+
+**Grok**
+
+① **Cursor 가 Grok Build 로** — 2026-11-30 공지로 Cursor 가 Grok Build 데스크톱 앱이 되고 Grok Build TUI 가 Cursor 의 에이전트 하네스·타사 모델을 실음, 12-07 부터 @Cursor 태그 대신 @Build. TUI 에 `/import-claude`·`/resume-claude` 가 있음
+
+② **가격표 Cursor → Grok Build** — 비교표·FAQ 의 Cursor 가 Grok Build 로 바뀜, 금액 그대로. 구독 화면·도움말은 아직 Cursor 표기
+
+③ **최신 모델 먼저는 Ultra 만** — 비교표 "Earliest access to all products & models" 가 개인 등급 중 Ultra 에만 체크. 지난 확인에서 못 봤던 사실
+
+④ **Token Rate 이름·대상 바뀜** — Cursor Token Rate → Grok Build Token Rate, 대상이 Teams → Teams·Enterprise, 자기 API 키 사용량에도 붙음($0.25/1M 그대로)
+
+⑤ **Premium 행사 끝남** — 구독 화면의 블랙프라이데이 "1달 값에 2달" 표시가 사라지고 월 $30
+
+⑥ **1080p 등급 표기 빠짐** — 가격표 Super 카드의 "Create 1080p, 15s videos" 줄이 빠져 1080p 를 어느 등급부터 주는지 적은 공식 문구가 없어짐
+
 ## 2026-12-05
 
 **매일 재확인 — Firecrawl · Obsidian**

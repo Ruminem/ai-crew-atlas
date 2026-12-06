@@ -2,6 +2,36 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-07
+
+**매일 재확인 — Perplexity · Jev**
+
+**Perplexity**
+
+① **teammates 가 Enterprise Pro 에도** — Max·Enterprise Max 만 → 개인 Max·Enterprise Pro·Enterprise Max. Enterprise 는 관리자가 누구에게 열지 정함
+
+② **Brain 이 Pro 에도** — Brain 글에서 등급 제한 문구가 빠지고 Max 글이 "everything in the Pro plan, including Brain in Computer" 로 적어, 공식끼리 갈렸던 것이 Computer 를 쓰는 Pro 까지로 맞춰짐. Skill improvement 만 미국 Max 전용
+
+③ **high·xhigh·ultra 가 Code Mode 로** — 셋 다 `@2026-12-01.0` 판으로 바뀜, 모델·추론 단계는 그대로. `high` 가 `sandbox` 를 새로 포함해 컨테이너를 띄우면 sandbox 요금이 더 붙고(MCP `perplexity_research` 도 `high` 를 부름), 실행당 도구 호출 40회 한도가 없어짐
+
+④ **Orchestrator 등급별 단가** — 지원하는 OpenAI 모델에 `flex` 0.5배·`priority` 2배, 429 로 거절된 요청은 과금 안 함. 2026-12 에 `amazon/ergo-1.0`($1 / $3)·`google/gemini-4-carbon`($4 / $20) 이 더해지고 `deepseek-v4.1-flash`·`glm-5.3-flash` 는 2026-12-15 까지 $0
+
+⑤ **Max 환불 규정** — EU·영국·튀르키예 14일, 한국·브라질 7일 안 해지면 월·연 모두 환불, 그 밖은 월 24시간·연 72시간 안 요청. 지난 확인에서 못 봤던 사실
+
+**Jev**
+
+① **공식 가격표 생김** — `typesafe.ai/pricing` 이 문서로 넘기던 308 → 따로 열리는 페이지. 등급은 `Jev.API`(종량제)·`Jev.Custom`(협의) 둘, 단가는 그대로
+
+② **Custom 에 SSO·BAA** — 가격표가 Custom 에 더 높은 호출 한도·ZDR·HIPAA 용 BAA·SSO 를 적음
+
+③ **BAA 공식끼리 갈림** — 엔터프라이즈 FAQ 는 HIPAA·BAA 를 지원하지 않는다고 적어 가격표와 반대
+
+④ **데이터는 미국 처리** — 엔터프라이즈 FAQ 가 모든 데이터를 미국에서 처리하고 VPC·온프레미스 없이 호스팅 API 로만 준다고 적음. SOC 2 Type II 보고서는 `trust.typesafe.ai` 에서 요청
+
+⑤ **ZDR 문의 메일 공개** — 문서에 없던 `sales@typesafe.ai` 를 엔터프라이즈 FAQ 가 ZDR 문의처로 적음
+
+⑥ **AI SDK 제공자 3.0.47** — `@ai-sdk/typesafe-ai` v3.0.45 → v3.0.47(2026-12-03), Apache-2.0 그대로
+
 ## 2026-12-06
 
 **매일 재확인 — ChatGPT · Grok**

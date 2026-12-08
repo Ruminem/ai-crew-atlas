@@ -2,6 +2,24 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-09
+
+**매일 재확인 — NotebookLM · Blotato**
+
+**NotebookLM**
+
+① **만화 만들기 생김** — 2026-12-08 Google 블로그: Studio 의 "Comic" 이 노트를 Nano Banana 3 그림의 만화로 만들고 "Revise" 로 고침, 웹·안드로이드·iOS. 등급·지역 조건은 글에 없음
+
+② **Workspace MCP 에 People API 정식** — 개발자 가이드(2026-12-01 갱신)가 People API 를 Developer Preview → 정식 제공 목록으로 옮김. Gemini Notebook 은 여전히 목록에 없음
+
+**Blotato**
+
+① **ContentSkills 가 MIT 공개** — 새로 찾음: 도움말이 `github.com/blotato/contentskills` 를 가리키고 LICENSE 원문이 MIT. 내 컴퓨터에서 도는 세로 영상 편집 앱과 글쓰기·예약 스킬, 편집기는 포크해 자기 브랜드로 팔 수 있음. MCP 서버 소스는 여기도 없음
+
+② **꼬리말도 12곳으로 맞춰짐** — 가격표·AI Info·MCP 랜딩 꼬리말이 "11 platforms" → "12 platforms"
+
+③ **지원 채팅은 할인 코드 안 줌** — 새로 찾음: Current Promo 도움말이 "support cannot create discount codes in the chat" 라고 적음
+
 ## 2026-12-08
 
 **매일 재확인 — Gemini · Higgsfield**

@@ -2,6 +2,30 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-10
+
+**매일 재확인 — Claude · Notion**
+
+**Claude**
+
+① **Slack 의 Claude Tag 정식** — 공개 베타 → 2026-12-08 Team·Enterprise 정식 출시(Microsoft Teams 판은 여전히 대기 명단)
+
+② **Explore 베타 나옴** — 2026-12-09, Team·Enterprise 에서 동료가 회사에 공유한 아티팩트를 찾아 쓰거나 사본을 만들어 고침(Team 기본 켜짐·Enterprise 는 Owner 가 켬)
+
+③ **보안 센터·중앙 관리 정식** — Enterprise 의 일부 베타 → 중앙 관리 2026-12-08 · 보안 센터 2026-12-09 정식 출시
+
+④ **M365 쓰기 도구 기본 켜짐** — 2026-12-09 부터 11-09 전에 커넥터를 붙인 Team·Enterprise 조직에서 기본 꺼져 있던 쓰기 도구가 "Always ask" 로 차례로 켜짐
+
+**Notion**
+
+① **여러 소스 질의 도구 폐기** — 2026-12-04 개발자 변경 기록: `notion-query-multiple-data-sources` 를 목록에서 빼고 `notion-query-data-sources` 의 SQL 모드(URL 여럿)로 대신함, 옛 이름 호출은 당분간 그쪽으로 넘어감
+
+② **목록 도구 넷이 하나로** — `notion-list-recent/favorite/shared/private-pages` → `notion-list-pages`. 문서의 도구 수 74 → 70, FAQ 표 71 → 67
+
+③ **가격표에 고급 MCP 줄** — 새로 찾음: 비교표 `Advanced MCP tools`(여러 DB 분석·일정 잡기·회의록·Enterprise Search·더 높은 요청 한도)가 Business·Enterprise 전용으로 표시됨. 개발자 문서는 캘린더 도구를 모든 등급의 사용자 인증 연결에 연다고 적어 둘이 다름
+
+④ **커넥터 페이지 주소 옮김** — `claude.com/connectors/notion` → `claude.com/marketplace/connectors/notion`, 도구 목록은 69개 그대로라 ①② 가 아직 안 들어감
+
 ## 2026-12-09
 
 **매일 재확인 — NotebookLM · Blotato**

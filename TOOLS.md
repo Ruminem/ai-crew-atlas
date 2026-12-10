@@ -1193,12 +1193,12 @@ MCP·커넥터가 무엇으로 과금되는지
 
 - **역할**: 기록
 - **한 줄**: 내 컴퓨터 폴더(볼트)에 든 마크다운 파일을 링크·그래프·플러그인으로 엮어 쓰는 로컬 우선 노트 앱. 동기화(Sync)와 웹 게시(Publish)는 유료 부가 서비스임
-- **클로드와 잇는 법**: 공식 커넥터 없음(`claude.com/connectors/obsidian` 이 `claude.com/marketplace/connectors/obsidian` 으로 넘어가 404 — 원문 열어 봄, 2026-12-05), Obsidian 이 내는 MCP 서버 없음(공식 도움말에 MCP 언급 없음). 2026-11-25 부터 Obsidian 도움말이 스킬 묶음을 "Obsidian Connectors" 라 부르지만 MCP 커넥터가 아니라 아래 4번의 스킬 플러그인임 — 경로는 넷임 (공식 도구를 CLI·Headless 로 나눠 아래 `클로드와 잇는 경로` 표에 다섯 줄로 적음)
+- **클로드와 잇는 법**: 공식 커넥터 없음(`claude.com/connectors/obsidian` 이 `claude.com/marketplace/connectors/obsidian` 으로 넘어가 404 — 원문 열어 봄, 2026-12-11), Obsidian 이 내는 MCP 서버 없음(공식 도움말에 MCP 언급 없음). 2026-11-25 부터 Obsidian 도움말이 스킬 묶음을 "Obsidian Connectors" 라 부르지만 MCP 커넥터가 아니라 아래 4번의 스킬 플러그인임 — 경로는 넷임 (공식 도구를 CLI·Headless 로 나눠 아래 `클로드와 잇는 경로` 표에 다섯 줄로 적음)
   1. 커뮤니티 플러그인 **Local REST API with MCP**(coddingtonbear, MIT, v5.6.0 · 앱 1.15.1 이상, 데스크톱 전용 — 5.6.0(2026-11-26)에서 `..` 경로를 거부하는 보안 수정) — 플러그인이 MCP 서버를 내장함. `https://127.0.0.1:27124/mcp/`(자체 발급 인증서) 또는 `http://127.0.0.1:27123/mcp/`(설정에서 켜야 함). 인증은 플러그인 설정의 API 키를 `Authorization: Bearer` 헤더로 보냄. 별도 파이썬 서버 `mcp-obsidian`(MarkusPfundstein, MIT, `uvx mcp-obsidian`, 환경 변수 `OBSIDIAN_API_KEY`)도 같은 플러그인에 붙음
   2. 공식 **Obsidian CLI**(`obsidian`, 앱 1.12 설치본 이상 · 1.12.7+ 권장) — 인증 없음, 대신 데스크톱 앱이 떠 있어야 함. 공식 **Obsidian Headless**(`npm install -g obsidian-headless`, 명령 `ob`, 오픈 베타, Node.js 22+) — Obsidian 계정 로그인(`ob login`, 2FA 지원)과 Sync/Publish 구독이 필요함
   3. Claude Code 가 볼트 폴더의 `.md` 파일을 직접 읽고 고침 — 인증 없음(파일 시스템 권한만)
-  4. 공식 **Obsidian Skills**(`obsidianmd/obsidian-skills`, MIT, 플러그인 1.2.3) — MCP 서버가 아니라 에이전트에게 Obsidian 마크다운·Bases·Canvas 형식과 CLI·Headless 쓰는 법을 가르치는 Agent Skills 묶음임. 2026-11-25 부터 **Claude 공식 플러그인 디렉터리**에 올라 claude.ai 에서 Obsidian 을 찾아 더함(옛 ZIP 손 업로드 절차는 도움말에서 지워짐). Claude Code 는 `claude plugin marketplace add obsidianmd/obsidian-skills` 뒤 `claude plugin install obsidian@obsidian-skills` 로 깖. 인증 없음. ChatGPT(Codex·Dots 에서도 됨)·Cursor·Grok Bot·Hermes Agent 에도 공식 플러그인으로, Kiro 에는 `kiro-cli powers install obsidian` 으로 올라 있고, Antigravity·Muse·GitHub Copilot·OpenCode 는 저장소 주소로 깖(Muse 는 Meta 클라우드에서 돌아 obsidian-cli 스킬이 안 됨) (공식 도움말 `Connectors`, 2026-11-26 수정). Claude 쪽 목록 페이지는 로그인 뒤에만 열려 필요한 Claude 요금제는 확인 못 함 — `claude.ai` 가 로그인 없이 403 (2026-12-05)
-- **확인한 날짜**: 2026-12-05
+  4. 공식 **Obsidian Skills**(`obsidianmd/obsidian-skills`, MIT, 플러그인 1.2.3) — MCP 서버가 아니라 에이전트에게 Obsidian 마크다운·Bases·Canvas 형식과 CLI·Headless 쓰는 법을 가르치는 Agent Skills 묶음임. 2026-11-25 부터 **Claude 공식 플러그인 디렉터리**에 올라 claude.ai 에서 Obsidian 을 찾아 더함(옛 ZIP 손 업로드 절차는 도움말에서 지워짐). Claude Code 는 `claude plugin marketplace add obsidianmd/obsidian-skills` 뒤 `claude plugin install obsidian@obsidian-skills` 로 깖. 인증 없음. ChatGPT(Codex·Dots 에서도 됨)·Cursor·Grok Bot·Hermes Agent 에도 공식 플러그인으로, Kiro 에는 `kiro-cli powers install obsidian` 으로 올라 있고, Antigravity·Muse·GitHub Copilot·OpenCode 는 저장소 주소로 깖(Muse 는 Meta 클라우드에서 돌아 obsidian-cli 스킬이 안 됨) (공식 도움말 `Connectors`, 2026-11-26 수정). Claude 쪽 목록 페이지는 로그인 뒤에만 열려 필요한 Claude 요금제는 확인 못 함 — `claude.ai` 가 로그인 없이 403 (2026-12-11)
+- **확인한 날짜**: 2026-12-11
 
 #### 무료·유료와 이용 조건
 
@@ -1224,15 +1224,15 @@ MCP·커넥터가 무엇으로 과금되는지
 - Sync·Publish 는 교육·비영리 40% 할인이 있음. Sync·Publish 는 7일 안 전액 환불, Catalyst·Commercial 과 선물용 Obsidian Credit 은 환불 불가 (가격표 FAQ 원문)
 - 달러 가격과 Sync 용량 표는 전부 원문 열어 봄 — Sync 가격·용량은 [Sync 페이지](https://obsidian.md/sync), Publish·Commercial 은 [가격표](https://obsidian.md/pricing)·[Publish 페이지](https://obsidian.md/publish), 100 GB 연 결제 월 $16 은 2024-03-20 Standard 요금제 공지
 - 일부 제3자 글의 "2026년에 Sync 가 한 요금제로 합쳐졌다"는 틀림 — Sync 페이지 원문에 Standard·Plus 두 등급이 그대로 있음. `/pricing` 요약 카드에는 Sync 가 $4/$5 한 칸으로만 보여 그것을 잘못 읽은 것으로 보임(추정)
-- Sync Plus 100 GB 증설의 월 결제가, 10–100 GB 사이 단계별 가격은 확인 못 함 — Sync 페이지·가격표·도움말 원문에 "100 GB 까지 올릴 수 있음"만 있고 값은 계정 대시보드 안에서만 보임(추정). 2026-11-17 에도 도움말·Sync 페이지·가격표 원문에 금액 없고, `obsidian.md/account/sync` 는 로그인 전에는 금액을 안 보임 (2026-12-05)
+- Sync Plus 100 GB 증설의 월 결제가, 10–100 GB 사이 단계별 가격은 확인 못 함 — Sync 페이지·가격표·도움말 원문에 "100 GB 까지 올릴 수 있음"만 있고 값은 계정 대시보드 안에서만 보임(추정). 2026-11-17 에도 도움말·Sync 페이지·가격표 원문에 금액 없고, `obsidian.md/account/sync` 는 로그인 전에는 금액을 안 보임 (2026-12-11)
 - 2026-10-08 도움말에 Sync regions 가 생김 — 원격 볼트를 다른 지역 서버로 옮길 수 있고 Headless 는 `--region` 옵션으로 고름. 선물용 Obsidian Credit 은 계정이 있는 한 만료되지 않는다고 같은 날 도움말에 더해짐 (공식, 원문 열어 봄)
 
 #### 클로드와 잇는 경로
 | 경로 | 되는 것 | 안 되는 것 · 조건 |
 |---|---|---|
 | Local REST API with MCP 플러그인 (+ 내장 MCP 또는 mcp-obsidian) | 노트 읽기·만들기·고치기·지우기(바이너리 포함), 제목·블록 참조·프런트매터 키 단위로 부분 패치, 전문 검색과 JsonLogic 메타데이터 질의, 태그 목록, 지금 열린 노트 읽기·쓰기, 명령 팔레트 명령 실행, 노트를 앱에서 열기, 볼트 이벤트 구독(SSE). Claude Code 는 `claude mcp add --transport http` 로 바로 붙음 | **Obsidian 데스크톱 앱이 떠 있어야 함**(플러그인이 앱 안에서 돔, `isDesktopOnly: true` 라 모바일 불가). 로컬 루프백이라 claude.ai 웹·모바일 앱에서는 그대로 못 씀. Claude Desktop 은 원격 HTTP MCP 를 직접 못 붙여 `mcp-remote` 다리가 필요함(플러그인 README). 커뮤니티 플러그인이라 Obsidian 이 보증하지 않음 |
-| 공식 Obsidian CLI | 앱에서 하는 거의 모든 것 — 노트 만들기·읽기·검색, 데일리 노트, 작업·태그·속성, Bases 질의(`base:query`), 링크·백링크, 이동·이름 바꾸기 때 **내부 링크 자동 갱신**(볼트 설정이 켜져 있으면), 노트·데일리 노트의 정해진 제목 절 아래에 덧붙이기(`append`·`prepend` 의 `heading=`), 파일 기록 비교, Sync·Publish 명령, 플러그인 재로드·스크린샷·`eval` 같은 개발자 명령. 공식 문서가 "agentic coding tools" 를 쓰는 쪽으로 직접 언급함 | **앱이 떠 있어야 함**(안 떠 있으면 첫 명령이 앱을 띄움). Claude Code 처럼 셸을 쓰는 클라이언트에서만 부름 — claude.ai 앱에서는 못 씀. MCP 서버가 아니라 셸 명령임 |
-| 공식 Obsidian Skills | 스킬 7개 — obsidian-markdown(위키링크·임베드·콜아웃·속성), obsidian-bases, json-canvas, obsidian-cli, obsidian-headless, defuddle(웹 페이지 → 마크다운), knap(JSON·CSV → 마크다운 템플릿). 형식 스킬은 파일만 읽고 쓰면 되므로 앱 없이 됨 | 스킬은 설명서라 그 자체로 기능을 더하지 않음. obsidian-cli 스킬은 데스크톱 앱이 떠 있어야 함. claude.ai 앱은 Claude 공식 플러그인 디렉터리에서 더함(2026-11-25 부터). 필요한 Claude 요금제는 확인 못 함 — 목록 페이지가 로그인 뒤에만 열림 (2026-12-05) |
+| 공식 Obsidian CLI | 앱에서 하는 거의 모든 것 — 노트 만들기·읽기·검색, 데일리 노트, 작업·태그·속성, Bases 질의(`base:query`), 링크·백링크, 이동·이름 바꾸기 때 **내부 링크 자동 갱신**(볼트 설정이 켜져 있으면), 노트·데일리 노트의 정해진 제목 절 아래에 덧붙이기(`append`·`prepend` 의 `heading=`), 파일 기록 비교, Sync·Publish 명령, 플러그인 재로드·스크린샷·`eval` 같은 개발자 명령. 공식 문서가 "agentic coding tools" 를 쓰는 쪽으로 직접 언급함. 1.16 조기 접근판(Catalyst, 2026-12-02)부터 `base:views` 가 `file=`·`path=` 를 받고 `content=` 에 `raw` 가 생기며 이름·경로·속성 검색이 빨라짐 — 공개판은 아직 1.15.x (공식 changelog, 2026-12-11) | **앱이 떠 있어야 함**(안 떠 있으면 첫 명령이 앱을 띄움). Claude Code 처럼 셸을 쓰는 클라이언트에서만 부름 — claude.ai 앱에서는 못 씀. MCP 서버가 아니라 셸 명령임 |
+| 공식 Obsidian Skills | 스킬 7개 — obsidian-markdown(위키링크·임베드·콜아웃·속성), obsidian-bases, json-canvas, obsidian-cli, obsidian-headless, defuddle(웹 페이지 → 마크다운), knap(JSON·CSV → 마크다운 템플릿). 형식 스킬은 파일만 읽고 쓰면 되므로 앱 없이 됨 | 스킬은 설명서라 그 자체로 기능을 더하지 않음. obsidian-cli 스킬은 데스크톱 앱이 떠 있어야 함. claude.ai 앱은 Claude 공식 플러그인 디렉터리에서 더함(2026-11-25 부터). 필요한 Claude 요금제는 확인 못 함 — 목록 페이지가 로그인 뒤에만 열림 (2026-12-11) |
 | 공식 Obsidian Headless (`ob`) | 데스크톱 앱 없이 서버·CI 에서 Sync 로 볼트를 받고 올림(일회·연속, pull-only·mirror 모드, 종단간 암호화 유지), Publish 로 게시(`ob publish`, dry-run 가능). 공식 문서가 "에이전트에게 컴퓨터 전체가 아니라 볼트만 주는 용도"를 이유로 듦 | 오픈 베타. **Sync 또는 Publish 유료 구독이 있어야 함**. 같은 기기에서 앱 Sync 와 같이 쓰면 충돌 날 수 있다고 공식 문서가 경고함. 노트 편집 기능은 없음 — 받은 파일을 Claude Code 가 고치고 다시 sync 하는 식으로 조합함 |
 | Claude Code 가 볼트 파일 직접 편집 | 볼트는 그냥 폴더의 마크다운이라 앱 없이 읽기·쓰기·검색·일괄 수정이 다 됨. 추가 설치·인증 없음 | 이름 바꾸기·이동 시 다른 노트의 `[[링크]]` 가 **자동으로 안 고쳐짐**(자동 갱신은 앱이 하는 일 — 공식 도움말). Bases·Dataview 같은 질의 결과, 그래프, 백링크 색인은 앱이 계산하는 것이라 파일만 봐서는 안 나옴. `.obsidian/` 설정을 잘못 건드리면 앱 설정이 깨질 수 있음(추정) |
 
@@ -1270,6 +1270,7 @@ MCP·커넥터가 무엇으로 과금되는지
 - [obsidianmd/obsidian-headless](https://github.com/obsidianmd/obsidian-headless) — 공식 (원문 열어 봄 — 배포본 `cli.js`·README·CHANGELOG 만, LICENSE 없음)
 - [coddingtonbear/obsidian-local-rest-api README · manifest.json · LICENSE](https://github.com/coddingtonbear/obsidian-local-rest-api) — 제3자 (커뮤니티 플러그인 원문)
 - [MarkusPfundstein/mcp-obsidian README · LICENSE](https://github.com/MarkusPfundstein/mcp-obsidian) — 제3자 (커뮤니티 원문)
+- [Changelog — Obsidian](https://obsidian.md/changelog) — 공식 (원문 열어 봄, 2026-12-09 1.16.1 까지)
 
 ### Jev
 [<kbd>↑ 목차</kbd>](#목차) [<kbd>☰ 한눈에 보기</kbd>](#한눈에-보기) [<kbd>← Obsidian</kbd>](#obsidian)

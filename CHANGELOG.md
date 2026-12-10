@@ -2,6 +2,30 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-11
+
+**매일 재확인 — Obsidian · Firecrawl**
+
+**Obsidian**
+
+① **CLI 조기 접근 개선** — 새로 찾음: 1.16 조기 접근판(Catalyst, 2026-12-02)부터 `base:views` 가 `file=`·`path=` 를 받고 `content=` 에 `raw` 가 생김, 이름·경로·속성 검색이 빨라짐. 공개판은 아직 1.15.x
+
+**Firecrawl**
+
+① **x.com 단가 내려감** — 요청당 30(기본 1 + 29) → 5, JSON 을 붙이면 9 (xAI 검색 도구 경유)
+
+② **LinkedIn 제공자 단가 바뀜** — Apollo 30 · Data Legion 기본 10 / 프리미엄 40 · FullEnrich 5 → 인물·회사 각각 Data Legion 기본 5·10 / 프리미엄 40·40 · FullEnrich 10·10 · Apollo 11·11, 설정이 없으면 Data Legion → FullEnrich → EnrichLayer → HarvestAPI 순서
+
+③ **다른 소셜 주소 단가** — 새로 찾음: LinkedIn 글 2(최대 4) · Instagram 프로필 8(최대 50) · Instagram 글·릴스 10 · TikTok 영상 10–30
+
+④ **Map 단가 표기 맞춰짐** — 가격표 요약 칸의 "1 / page" 가 빠져 billing 문서·가격표가 모두 호출당 1
+
+⑤ **제3자 데이터 약관 새 판** — 일반 조항 v2.0.0 → v2.1.0 (시행일 표기는 2026-09-21 그대로)
+
+⑥ **MCP 에 상품 검색 도구** — `firecrawl-mcp` v3.42.0 → v3.43.1, `shopping_search`(호출당 5 크레딧) 더해짐. README 에 `claude mcp add --web` 으로 claude.ai 커넥터로 붙이는 길이 실림
+
+⑦ **12월 새 데이터·기능** — 12-07 OSHA 기록 · 12-08 지역 업체 검색 · 12-09 Firecrawl Local 의 키 없는 검색(changelog 는 월 1,000 무료 크레딧, Local 문서는 속도 제한만 적어 갈림) · 12-10 구직 도구 갱신(채용 공고 750만 건 넘게·급여 비교)
+
 ## 2026-12-10
 
 **매일 재확인 — Claude · Notion**

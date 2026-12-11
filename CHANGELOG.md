@@ -2,6 +2,36 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-12
+
+**매일 재확인 — ChatGPT · Grok**
+
+**ChatGPT**
+
+① **GPT-6.3 Astra 추가** — Work·Codex 모델이 GPT-6.2 Astra 까지 → 2026-12-11 GPT-6.3 Astra 순차 배포(Plus 이상, 채팅에선 못 고름, 포함 사용량은 GPT-6.2 Astra 의 약 3배, Codex 5시간 어림 18–150, CLI 0.177.1 이상)
+
+② **영상·오디오 이해** — 없음 → GPT-6.3 Astra 로 Work·Codex 에서 올린 영상·오디오를 읽음(Plus·Pro·Business·Enterprise)
+
+③ **옛 음성 은퇴 끝남** — 12-11 은퇴 예정 → 은퇴함, Live 가 기본(영상·화면 공유만 아직 Advanced)
+
+④ **custom GPT 은퇴 끝남** — 12-11 은퇴 예정 → 은퇴함, 이제 화면에서 옮기는 것은 유예받은 고객만. 가격표·Go 도움말은 아직 custom GPTs 를 적음
+
+⑤ **Dot 이 이메일을 받음** — 없음 → 2026-12-08 부터 Pro·Business 의 Dot 이 자기 이메일 주소로 일을 받음(Enterprise 는 기본 꺼짐)
+
+⑥ **이미지 굿즈 주문** — 없음 → 2026-12-10 부터 미국에서 Images 로 만든 그림을 Fourthwall 로 찍어 받음
+
+⑦ **Free·Go 채팅 모델 표기 갈림** — 모델 도움말이 GPT-5.6 Luna → GPT-6 Luna 로 적음(Free FAQ·Go 도움말은 GPT-5.6 Luna 그대로)
+
+⑧ **GPT-6.1 Terra 표기 갈림** — 새로 찾음: chatgpt.com 비교표는 Free·Go 도 "Yes", learn 가격·changelog 는 못 씀
+
+⑨ **Sites 호스팅 과금 예고** — 새로 찾음: 2027-01-31 까지 무료, 2027-02-01 부터 Plus·Pro·Business 의 월 허용량 초과분에 과금 예정
+
+**Grok**
+
+① **추천 시 Premium 2주 체험** — 새로 찾음: Premium·Super·Ultra 개인 구독자의 추천을 받은 새 사용자(한국 포함 16개 나라, 카드 필요)는 Premium 2주 무료 체험, 추천한 쪽은 사용량 리셋 1회(Referral Program Terms 2026-11-04)
+
+② **기업 약관 새 판** — 2026-08-14 판 → 2026-10-27 판(인용해 둔 생성물 양도·1년 자동 갱신 문구는 그대로)
+
 ## 2026-12-11
 
 **매일 재확인 — Obsidian · Firecrawl**

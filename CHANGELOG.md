@@ -2,6 +2,28 @@
 
 조사 내용 — 요금·등급·약관·기능 — 이 무엇에서 무엇으로 바뀌었는지 날짜별로 적어 도구들의 동향을 따라가는 곳임. 최신이 위임. 웹 페이지의 모양·쓰는 법이 바뀐 것은 적지 않음. 값마다의 근거는 각 도구 항목의 출처 줄에 있음.
 
+## 2026-12-13
+
+**매일 재확인 — Perplexity · Jev**
+
+**Perplexity**
+
+① **Claude 공식 커넥터 있음** — 새로 찾음: Claude 디렉터리에 Perplexity 가 낸 "Perplexity Computer" 커넥터가 있음(2026-10 추가, Anthropic verified). Claude 대시보드를 Computer 로 넘겨 다시 짓고 그 스레드·파일을 읽는 일만 하고, Perplexity 크레딧으로 과금됨. 지난 확인에서는 "목록에 없음"으로 적었음
+
+② **Claude API 로 바로 붙임** — 새로 찾음: 공식 MCP 문서가 Anthropic Messages API 의 MCP 커넥터에 `https://api.perplexity.ai/mcp` 와 Perplexity API 키를 넣는 법을 적음
+
+③ **Agent API 에 browser 도구** — 없음 → 2026-12 새 도구. 페이지 열기·클릭·입력·스크린숏·내려받기를 하고, 호출당 요금 없이 컨테이너 시간을 sandbox 단가($0.03/20분 블록)로 냄
+
+④ **GPT-6.3 Astra 추가** — Agent API·Orchestrator API 에 $8 / $40(272k 넘으면 $16 / $60)로 들어옴. GPT-5·5 mini·5 nano 는 2026-12-11 에 목록에서 빠짐
+
+⑤ **API 크레딧 14일 환불** — 새로 찾음: 잘못 산 크레딧은 산 날부터 14일 안에 안 쓴 것만 환불됨(API 결제 도움말)
+
+⑥ **Comet 무료 공식 확인** — 제3자(TechCrunch)만 → Comet 페이지 FAQ 가 "Yes. Comet is a free AI browser" 로 답함
+
+⑦ **Education Pro 글끼리 맞음** — 갈림 → 해당 글에서 "unlimited Pro Searches" 가 빠져 Pro 와 같은 주간 한도라는 비교 표와 맞음
+
+⑧ **Mac 16GB 도 Hybrid 로** — 새로 찾음: Personal Computer 는 Local 모드에 36GB 를 권하고, Hybrid 에서 Gemma 4 E4B 를 쓰면 16GB 로도 됨
+
 ## 2026-12-12
 
 **매일 재확인 — ChatGPT · Grok**
